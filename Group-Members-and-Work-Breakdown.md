@@ -3,6 +3,6 @@
 3. UI
 4. Other & deploy
 
-* Richard Huang
-* Kyle Sun
-* Kyle Godby
+* **Richard Huang**
+* **Kyle Sun**
+* **Kyle Godby**
